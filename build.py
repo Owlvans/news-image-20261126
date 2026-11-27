@@ -148,7 +148,7 @@ STORIES = [
      "captain and a Pakistani worker were also hurt.", 29.37, 47.98),
     (2, "KYIV", "Russian missiles hit Kyiv; seven wounded",
      "Ballistic strikes hit a shopping centre and two buildings; 113 drones "
-     "flew overnight. A couple died in Kharkiv.", 50.45, 30.52),
+     "flew overnight, 87 of them downed.", 50.45, 30.52),
     (3, "GAZA", "Israel kills Hamas deputy minister",
      "Nine Palestinians killed overnight, including Khaled Abu Nada and "
      "his wife — a third straight night of strikes.", 31.42, 34.35),
@@ -162,11 +162,11 @@ STORIES = [
      "12,021 confirmed, nearly half dead — the fastest-growing Ebola "
      "outbreak ever. Fighting disrupts the response.", 1.57, 30.25),
     (7, "BANGKOK", "Blast and fire at Bangkok refinery",
-     "Seven hurt, four seriously, at Bangchak's Phra Khanong plant. Fire "
+     "Nine workers injured at Bangchak's Phra Khanong plant. The fire was "
      "out in 30 minutes; all units shut.", 13.76, 100.50),
-    (8, "CAIRO", "Tanker explosion in Cairo kills 31",
-     "A car hit a tanker on the ring road; it overturned and caught fire. "
-     "Lawmakers demand accountability.", 30.04, 31.24),
+    (8, "KHARKIV", "Russian drone kills couple in Kharkiv",
+     "A drone hit a high-rise apartment block in the morning, killing a "
+     "married couple, aged 37 and 38.", 49.99, 36.23),
     (9, "NEW YORK", "Thanksgiving storm cuts power to 900,000",
      "A nor'easter lashed the East Coast with 70 mph gusts. The 100th "
      "Macy's parade moves to Saturday.", 40.71, -74.01),
@@ -194,9 +194,9 @@ STORIES = [
 ]
 
 TICKERS = [
-    "WASHINGTON — US approves $621.9m F-16 package for Ukraine",
+    "TEHRAN — Iran denies Kuwait attack, offers joint probe",
     "Trump demands probe into GDP data",
-    "NEW YORK — Court upholds Mamdani rent freeze",
+    "KYIV — Zelensky: Russia readies new mass attack",
 ]
 
 
@@ -206,7 +206,7 @@ def draw_pins(draw):
     # nudge those markers apart with a short leader line from the true
     # location to the offset marker.
     offsets = {1: (17, -4), 2: (16, -20), 3: (-24, -18), 4: (12, 14),
-               6: (-10, -10), 8: (-17, 14), 11: (13, 11), 12: (-15, 11),
+               6: (-10, -10), 8: (24, -6), 11: (13, 11), 12: (-15, 11),
                13: (22, -2), 14: (2, -18)}
     for num, _kick, _head, _deck, lat, lon in STORIES:
         x, y = project(lon, lat)

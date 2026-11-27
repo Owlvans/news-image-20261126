@@ -9,7 +9,7 @@ outlines, public domain) with numbered pins, and a 4×4 grid of headline
 cards — sixteen stories in all: the Iranian drone strike in Kuwait, the
 Kyiv missile strikes, Gaza, the Jazan refinery attack, the EU budget summit
 ending without a deal, Congo's Ebola outbreak passing 12,000 cases, the
-Bangkok refinery blast, Cairo's tanker explosion, the Thanksgiving
+Bangkok refinery blast, the Kharkiv drone strike, the Thanksgiving
 nor'easter, Guinea-Bissau's delayed elections, the Mackenzie terror
 conviction in Kenya, Serbia's presidential election date, Romania's charges
 against Simion, Iraq's border closures, Dhaka's garment-worker clashes, and
